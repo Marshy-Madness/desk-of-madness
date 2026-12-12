@@ -1,6 +1,10 @@
 {
   "name": "desk-of-madness",
   "version": "0.5.1",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Marshy-Madness/desk-of-madness.git"
+  },
   "description": "Desk of Madness: a game-aware desk for notes, checklists, counters and guides on Steam Deck",
   "type": "module",
   "scripts": {
